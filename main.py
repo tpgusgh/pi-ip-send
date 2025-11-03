@@ -1,5 +1,3 @@
-
-
 #라즈베리파이용 python 스크립트
 import requests
 import socket
@@ -11,7 +9,7 @@ SERVER_URL = "https://example.com/pi-boot"  # 실제 서버 주소로 바꾸세�
 def get_ip():
     s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
     try:
-        s.connect(("8.8.8.8", 80))
+        s.connect(("8.8.8.8", 80)) # 와이파이 되는지 확인용
         ip = s.getsockname()[0]
     except Exception:
         ip = "Unknown"
